@@ -96,8 +96,8 @@
 #### ➡️ Request
 
 > METHOD `GET` <br/>
-> PATH `/stats/top/department`
-> QUERY `key=DEPARTMENT_TYPE`
+> PATH `/stats/top/department` <br/>
+> QUERY `key=DEPARTMENT_TYPE` <br/>
 > ex) `/stats/top/department?key=it` 
 
 
