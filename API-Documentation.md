@@ -15,6 +15,32 @@
 >    "total_count" : 0
 > }
 
+# 전체 사용자 대비 해당 MBTI 사용자 수 조회
+동BTI 검사를 진행한 전체 사용자 수 대비 해당 MBTI 결과가 나온 인원 수를 조회합니다
+
+#### ➡️ Request
+
+> METHOD `GET` <br/>
+> PATH `/stats?type=TYPE`
+
+#### ⬅️ Response
+
+> 200 성공
+> ```json
+> {
+>    "status" : 200,
+>    "count" : 0,
+>    "total_count" : 0
+> }
+> ```
+
+> 400 BAD REQUEST (유효하지 않은 Type)
+> ```json
+> {
+>    "status" : 400,
+>    "message" : "type 의 값이 유효하지 않습니다"
+> }
+> ```
 
 # 결과 생성
 동BTI 검사를 진행한 결과를 저장합니다
